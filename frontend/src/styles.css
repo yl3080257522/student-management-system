@@ -1,0 +1,88 @@
+:root {
+  --sims-bg: #f0f4f8;
+  --sims-primary: #1a5f7a;
+  --sims-accent: #159895;
+  --sims-sidebar: #0b3a4a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  margin: 0;
+  height: 100%;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--sims-bg);
+  color: #1f2d3d;
+}
+
+.page-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 40, 60, 0.08);
+}
+
+.page-title {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.filter-bar {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-item {
+  background: linear-gradient(135deg, #1a5f7a, #159895);
+  color: #fff;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.stat-item .label {
+  opacity: 0.9;
+  font-size: 13px;
+}
+
+.stat-item .value {
+  margin-top: 8px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* 弹窗相对主内容区水平+垂直居中（扣除左侧 220px 侧栏） */
+.el-overlay-dialog {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding-left: 220px !important;
+  box-sizing: border-box !important;
+}
+
+.el-overlay-dialog .el-dialog {
+  margin: 0 !important;
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+}
+
+@media (max-width: 768px) {
+  .el-overlay-dialog {
+    padding-left: 0 !important;
+  }
+}
+

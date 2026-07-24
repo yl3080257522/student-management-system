@@ -1,0 +1,27 @@
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.local
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/secrets.*
+
+# Misc
+*.swp
+*.tmp
